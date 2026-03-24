@@ -83,7 +83,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'sales_inventory_db',
         'USER': 'postgres',
-        'PASSWORD': 'avinash',
+        'PASSWORD': 'your_database_password',
         'HOST': 'localhost',
         'PORT': '5432',
     }
